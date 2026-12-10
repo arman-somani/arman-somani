@@ -42,17 +42,11 @@ I enjoy building useful products, experimenting with technology, and turning ide
 
 </div>
 
-## 🚍 Welcome
+## 🐍 Contribution Snake
 
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/arman-somani/arman-somani/main/assets/welcome-marquee.svg" width="100%" alt="WELCOME TO PROFILE scrolling LED sign" />
-
-</div>
-
-## 🐍 Contribution Snake
-
-<div align="center">
 
 *The snake follows the green squares in my GitHub contribution history.*
 
