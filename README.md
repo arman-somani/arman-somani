@@ -25,7 +25,7 @@ I enjoy building useful products, experimenting with technology, and turning ide
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,python,html,css,react,nodejs, vite,firebase,git,github,cloudflare,vscode&perline=7)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,ts,python,html,css,react,nodejs,vite,firebase,git,github,cloudflare,vscode&perline=7)](https://skillicons.dev)
 
 </div>
 
